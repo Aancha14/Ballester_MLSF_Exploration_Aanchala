@@ -22,3 +22,8 @@ Molecular data from the [MLSF-protocol](https://github.com/vktrannguyen/MLSF-pro
 
 ## Tools Used
 Python, RDKit, scikit-learn, XGBoost, UMAP, Matplotlib
+
+## What I Learned. 
+- The featurise -> train -> evaluate workflow is structurally identical to my NLP and cosmology pipelines — the domain changes, but the methodology transfers.
+- SVM outperforming ANN on this data reinforced my understanding that representation quality (Morgan fingerprints capture relevant substructures) often matters more than model complexity, a principle I have seen in my own text classification work.
+- The Tanimoto asymmetry between actives and inactives made clear why training set composition and benchmark design are so critical.
