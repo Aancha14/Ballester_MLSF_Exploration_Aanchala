@@ -18,7 +18,7 @@ An exploratory analysis applying machine learning to acetylcholinesterase (ACHE)
 - Butina clustering (143 clusters) produces chemically meaningful groupings vs K-Means geometric cuts
 
 ## Data Source
-Molecular data from the [MLSF-protocol](https://github.com/vktrannguyen/MLSF-protocol) repository (Tran-Nguyen, V. K., Junaid, M., Simeon, S. & Ballester, P. J. *Nat. Protoc.* **18**, 3460–3511, 2023).
+Molecular data from the [MLSF-protocol](https://github.com/vktrannguyen/MLSF-protocol) repository (Tran-Nguyen, V. K., Junaid, M., Simeon, S. & Ballester, P. J. A practical guide to machine-learning scoring for structure-based virtual screening. Nat. Protoc. 18, 3460–3511 (2023)).
 
 ## Tools Used
 Python, RDKit, scikit-learn, XGBoost, UMAP, Matplotlib
